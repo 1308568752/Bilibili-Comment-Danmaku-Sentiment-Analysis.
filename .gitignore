@@ -1,0 +1,19 @@
+# 忽略数据、缓存、大文件
+*.xlsx
+*.csv
+*.png
+*.jpg
+*.log
+*.txt
+*.pdf
+*.json
+*.pdparams
+*.bin
+*.zip
+*.rar
+__pycache__/
+*.pyc
+*.pyo
+paddle_cache/
+debug_pages/
+.env
